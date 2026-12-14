@@ -1,0 +1,4 @@
+Internet of Things Practical examination
+Savitribai Phule Pune University
+Department of Computer Science
+Raspberry Pi Python script test
